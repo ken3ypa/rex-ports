@@ -1,0 +1,38 @@
+name: Bug report
+description: Report a bug or unexpected behavior in rex-ports
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start a dev server in Rex (or locally)
+        2. Trigger `Ports: List Listening Ports…`
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: snippet
+    attributes:
+      label: Sample `lsof` / `ss` / `rex do ports_list json=true` output (optional)
+      description: If this is a parsing, service-detection, or remote-host issue, an anonymized snippet helps a lot.
+      render: text
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment
+      placeholder: |
+        - OS: macOS ... / Linux ...
+        - Rex version: ...
+        - Local or remote host: local / ssh / Tailscale
+        - Install method: Amber / lazy.rex / manual
+    validations:
+      required: true

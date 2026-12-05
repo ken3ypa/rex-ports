@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest an improvement or new port / dev-server workflow for rex-ports
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Workflow / problem
+      description: What dev server, port management, or remote forwarding workflow are you trying to streamline in Rex?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Describe the Command Palette action, picker items, `rex do` arguments, or configuration you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Any examples, edge cases (remote hosts, Docker/OrbStack, multiple worktrees, etc.), or alternatives considered.
