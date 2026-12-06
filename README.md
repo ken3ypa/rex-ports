@@ -11,6 +11,10 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 <p>
+  <strong>English</strong> | <a href="README.ja.md">日本語</a>
+</p>
+
+<p>
   <a href="#why-rex-ports">Why</a> ·
   <a href="#actions">Actions</a> ·
   <a href="#install">Install</a> ·
